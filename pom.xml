@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.conversor</groupId>
+    <artifactId>conversor-monedas</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+    <name>Conversor de Monedas</name>
+    <description>Conversor de monedas con API de tasas de cambio - sin API KEY</description>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!--
+            Gson 2.10.1 - Librería para manejo de JSON
+            JAR ubicado en la carpeta /lib del proyecto.
+
+            INSTRUCCIONES DE INSTALACIÓN MANUAL:
+            1. Descarga el archivo desde:
+               https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+            2. Guárdalo en la carpeta "lib/" del proyecto.
+            3. En IntelliJ: File > Project Structure > Modules > Dependencies
+               > "+" > JARs or Directories > selecciona lib/gson-2.10.1.jar
+        -->
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.10.1</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/lib/gson-2.10.1.jar</systemPath>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>com.conversor.Main</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

@@ -1,0 +1,29 @@
+# ── IntelliJ IDEA ──────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ── Maven ───────────────────────────────────────────────────────────────────
+target/
+
+# ── Compilados Java ─────────────────────────────────────────────────────────
+*.class
+
+# ── Sistema operativo ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
+
+# ── Variables de entorno / configuración sensible ───────────────────────────
+.env
+*.properties.local
+config.local.*
+
+# ── NOTA DE SEGURIDAD ───────────────────────────────────────────────────────
+# Esta aplicación NO usa API KEY.
+# Si en el futuro se agrega autenticación, NUNCA hacer commit de claves.
+# Usar variables de entorno o un archivo .env (ya excluido arriba).
